@@ -1,7 +1,9 @@
 # Step by Step Guide
 ## Set Up the Project from Scratch
 
-* Install Omnet++ version 4.6
+* Install Omnet++ version 4.5 from here
+ * https://omnetpp.org/component/jdownloads/category/32-release-older-versions?Itemid=-1
+ * (you may need to search on different pages until you find it)
 * clone one the following repositories
  * https://github.com/ruthoOmnetWin/sensorSim (windows)
  * https://github.com/ThomasRueckert/sensorSim (linux)

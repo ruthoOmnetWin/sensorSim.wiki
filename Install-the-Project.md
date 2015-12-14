@@ -9,10 +9,13 @@
  * (do not install INET)
  * ('General' > 'Existing Projects into Workspace')
  * import 'Application Clustering', 'Application Clustering Implementations', 'Mixim', 'SensorTechnology' and 'WakeUpRecv' one by one
-* for a clean build right-click every project and choose 'build configurations'>'clean all' so you can build the projects by yourself
+* for a clean build right-click every project and choose 'clean project'
+* when all projects are cleaned up right click them and choose 'build project'
 * when building the projects use the following direction:
  * build mixim first, it has no dependencies
  * build sensortechnology second, it only depends on mixim
+ * then build applicationclustering and wakeuprecv
+ * build applicationclusteringimplementations last
 
 ## TroubleShooting
 

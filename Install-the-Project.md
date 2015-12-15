@@ -22,4 +22,4 @@
 ## TroubleShooting
 
 ### shared libraries (dlls) can not be found (for example -lmixim)
-* 
+* you may need to delete the given mixim module and install it again by yourself
